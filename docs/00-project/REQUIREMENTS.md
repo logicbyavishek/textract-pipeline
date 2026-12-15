@@ -31,6 +31,13 @@ Status: Draft baseline for owner approval. IDs are proposed traceability identif
 | NFR-08 | Documentation and ADRs maintained; no fixed development deadline. |
 
 ## Open decisions register
+Approval cross-reference (2026-12-12): ADR-0005 supersedes the historical Open labels
+below for PostgreSQL/Psycopg (O-01 engine), changed-case conflict and within-case PDF
+deduplication (O-03), successful-case configurable 3600-second retention and S3
+versioning (O-06), and UUID ingestion IDs (O-09). Python 3.12 is also approved.
+Detailed schemas, recovery/retry policy, failed/output retention and other unresolved
+items remain open. AWS region is not selected.
+
 | ID | Decision | Status / required by |
 |---|---|---|
 | O-01 | Database engine and data/access model | Open / M01 |
@@ -43,4 +50,6 @@ Status: Draft baseline for owner approval. IDs are proposed traceability identif
 | O-08 | Downstream completion notification | Recommended, not approved |
 | O-09 | Manual ingestion ID generation and exact output collision policy | Open / M01 contracts |
 
-No numerical workload limits beyond the confirmed 50-page default are approved here. No database or region is selected by this document.
+No additional numerical workload limits are approved here. PostgreSQL is selected
+by ADR-0003/ADR-0005; region remains unselected. ADR-0004/ADR-0005 record the accepted
+successful-case retention default.

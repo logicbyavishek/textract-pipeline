@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "textract-pipeline"
+version = "0.1.0"
+description = "Local foundation for the Textract document extraction pipeline"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["boto3", "pydantic-settings", "psycopg[binary]", "python-dotenv"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: explicitly approved live service tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = [".uv-cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
