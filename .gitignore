@@ -23,9 +23,11 @@ credentials
 .coverage
 .coverage.*
 htmlcov/
+.tmp/
 
 # Development tools
 .ruff_cache/
+.uv-cache/
 .mypy_cache/
 .idea/
 .vscode/
